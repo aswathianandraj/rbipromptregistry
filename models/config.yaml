@@ -1,0 +1,31 @@
+models:
+
+  qwen3-14b:
+
+    family: qwen
+
+    provider: ollama
+
+    quantization: q4_k_m
+
+    temperature: 0
+
+  deepseek-r1-distill-qwen-14b:
+
+    family: deepseek
+
+    provider: ollama
+
+    quantization: q4_k_m
+
+    temperature: 0
+
+  gpt-oss-20b:
+
+    family: gpt-oss
+
+    provider: openrouter
+
+    quantization: fp16
+
+    temperature: 0

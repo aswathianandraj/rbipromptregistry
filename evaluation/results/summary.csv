@@ -1,0 +1,2 @@
+model,prompt_version,num_cases,schema_validity_rate,accuracy,avg_latency,avg_input_tokens,avg_output_tokens
+qwen3-14b,1.1.0,36,1.0,1.0,0.0,16.916666666666668,4.833333333333333
