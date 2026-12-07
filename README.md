@@ -2,6 +2,9 @@ RBI Regulatory Intelligence Prompt Registry
 Overview
 This project implements a production-style Prompt Registry for RBI Regulatory Intelligence workflows.
 
+To install run
+pip install requirements.txt
+
 The registry contains:
 
 Query Classifier
